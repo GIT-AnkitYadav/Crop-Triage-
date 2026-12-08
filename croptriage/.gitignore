@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Environment variables (NEVER commit secrets)
+.env
+*.env
+!.env.example
+!**/.env.example
+
+# Build outputs
+client/dist/
+client/build/
+
+# Uploads & Model Weights
+server/uploads/*
+!server/uploads/.gitkeep
+ml-service/weights/*.pt
+ml-service/weights/*.pth
+ml-service/weights/*.h5
+ml-service/weights/*.onnx
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
